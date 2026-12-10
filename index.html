@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MHTECHIN - Enterprise Technology</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      color: #222;
+    }
+
+    /* Top Navigation Bar */
+    .top-bar {
+      background-color: #ffffff;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .logo-area h2 {
+      margin: 0;
+      color: #0b132b;
+      font-size: 22px;
+    }
+
+    .logo-area small {
+      color: #555;
+      font-size: 11px;
+    }
+
+    .menu a {
+      text-decoration: none;
+      color: #333;
+      margin: 0 12px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .menu a:hover {
+      color: #1d4ed8;
+    }
+
+    .contact-btn {
+      background-color: #1d4ed8;
+      color: white;
+      padding: 9px 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    /* Hero / Main Banner */
+    .main-box {
+      background-color: #eef2ff;
+      padding: 60px 40px;
+      text-align: left;
+      max-width: 1000px;
+      margin: 30px auto;
+      border-radius: 10px;
+      border: 1px solid #dbeafe;
+    }
+
+    .tag {
+      background-color: #ffffff;
+      padding: 5px 12px;
+      border-radius: 15px;
+      font-size: 12px;
+      color: #1d4ed8;
+      font-weight: bold;
+      display: inline-block;
+      margin-bottom: 15px;
+    }
+
+    .main-box h1 {
+      font-size: 34px;
+      color: #111827;
+      margin: 0 0 10px 0;
+      line-height: 1.3;
+    }
+
+    .sub-text {
+      font-size: 16px;
+      font-weight: bold;
+      color: #1d4ed8;
+      margin-bottom: 12px;
+    }
+
+    .desc {
+      font-size: 15px;
+      color: #4b5563;
+      max-width: 650px;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+
+    .btn-dark {
+      background-color: #111827;
+      color: white;
+      padding: 11px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+      margin-right: 10px;
+    }
+
+    .btn-light {
+      background-color: #ffffff;
+      color: #111827;
+      padding: 11px 20px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    /* Services Section */
+    .services-area {
+      max-width: 1000px;
+      margin: 20px auto 40px auto;
+    }
+
+    .services-area h3 {
+      margin-bottom: 15px;
+      color: #111827;
+    }
+
+    .cards-row {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .service-item {
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 8px;
+      border: 1px solid #e5e7eb;
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .service-item h4 {
+      margin: 0 0 8px 0;
+      color: #1d4ed8;
+    }
+
+    .service-item p {
+      margin: 0;
+      font-size: 13px;
+      color: #555;
+      line-height: 1.5;
+    }
+
+    /* Footer */
+    .bottom-footer {
+      background-color: #111827;
+      color: #ccc;
+      text-align: center;
+      padding: 15px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="top-bar">
+    <div class="logo-area">
+      <h2>MHTECHIN</h2>
+      <small>Think, Plan & Execute</small>
+    </div>
+    <div class="menu">
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">Services</a>
+      <a href="#">Industries</a>
+      <a href="#">Business</a>
+      <a href="#">Freelancing</a>
+      <a href="#">About</a>
+    </div>
+    <button class="contact-btn" onclick="showAlert('Contact Sales')">Contact Sales</button>
+  </div>
+
+  <!-- Main Banner -->
+  <div class="main-box">
+    <div class="tag">MHTECHIN • Enterprise Technology • Global Delivery</div>
+    <h1>MHTECHIN — Engineering the digital backbone of modern enterprises.</h1>
+    <div class="sub-text">Think, Plan & Execute.</div>
+    <p class="desc">
+      MHTECHIN is a global enterprise technology company that designs, builds and operates mission-critical cloud, AI, data and cybersecurity solutions for organizations that can't afford to stand still.
+    </p>
+    <button class="btn-dark" onclick="showAlert('Talk to an Expert')">Talk to an expert →</button>
+    <button class="btn-light" onclick="showAlert('Explore Platform')">Explore platform</button>
+  </div>
+
+  <!-- Core Services -->
+  <div class="services-area">
+    <h3>Our Core Solutions</h3>
+    <div class="cards-row">
+      <div class="service-item">
+        <h4>Cloud Solutions</h4>
+        <p>Reliable and scalable cloud setup for smooth business operations.</p>
+      </div>
+      <div class="service-item">
+        <h4>AI & Automation</h4>
+        <p>Smart artificial intelligence tools to automate daily workflows.</p>
+      </div>
+      <div class="service-item">
+        <h4>Data Analytics</h4>
+        <p>Secure data handling and analytics for better decision making.</p>
+      </div>
+      <div class="service-item">
+        <h4>Cybersecurity</h4>
+        <p>Complete digital protection for enterprise systems and networks.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="bottom-footer">
+    © 2026 MHTECHIN | Redesigned by Abhishek Shelke
+  </div>
+
+  <!-- Simple JS for Button Click -->
+  <script>
+    function showAlert(sectionName) {
+      alert("Welcome to MHTECHIN - " + sectionName + " section!");
+    }
+  </script>
+
+</body>
+</html>
